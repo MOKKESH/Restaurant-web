@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEMBU — Heritage South Indian &amp; Tamil Nadu Kitchen</title>
+  <meta name="description" content="Sembu reimagines the culinary traditions of Tamil Nadu and the Chettinad region. Experience ancestral recipes, fresh banana leaf service, and slow-cooked earthen pot meals in a contemporary, tactile space.">
+  <meta name="theme-color" content="#2C1A11">
+
+  <!-- Typography: Playfair Display (display serif), Space Grotesk (body sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       LOADING SCREEN
+       ═══════════════════════════════════════════════ -->
+  <div id="loading-screen" role="status" aria-label="Loading Sembu">
+    <svg class="kolam-loader" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 50 10 L 90 50 L 50 90 L 10 50 Z" />
+      <circle cx="50" cy="50" r="15" />
+      <circle cx="50" cy="25" r="3" fill="currentColor" />
+      <circle cx="50" cy="75" r="3" fill="currentColor" />
+      <circle cx="25" cy="50" r="3" fill="currentColor" />
+      <circle cx="75" cy="50" r="3" fill="currentColor" />
+      <path d="M 50 25 C 65 25, 75 35, 75 50 C 75 65, 65 75, 50 75 C 35 75, 25 65, 25 50 C 25 35, 35 25, 50 25 Z" />
+    </svg>
+    <span class="loader-text">Sembu</span>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION — Top bar with hamburger
+       ═══════════════════════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Main Navigation">
+    <a href="#intro" class="nav-mark" aria-label="Sembu — return to top">
+      <span class="brand-name">Sembu</span>
+      <span class="brand-sub">South Indian Kitchen</span>
+    </a>
+    <button id="nav-trigger" class="nav-trigger" aria-expanded="false" aria-controls="nav-sidebar" aria-label="Open navigation menu">☰</button>
+  </nav>
+
+  <!-- Sidebar backdrop overlay -->
+  <div id="nav-overlay" class="nav-overlay" aria-hidden="true"></div>
+
+  <!-- Slide-in Sidebar Panel -->
+  <div id="nav-sidebar" class="nav-sidebar" role="dialog" aria-label="Site Navigation" aria-modal="true">
+    <div class="nav-sidebar-header">
+      <span class="nav-sidebar-brand">Sembu</span>
+      <button id="nav-close" class="nav-close" aria-label="Close navigation">✕</button>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#intro"><span class="num">01</span>Home</a></li>
+      <li><a href="#philosophy"><span class="num">02</span>Philosophy</a></li>
+      <li><a href="#full-menu"><span class="num">03</span>The Menu</a></li>
+      <li><a href="#signature-journey"><span class="num">04</span>The Feast</a></li>
+      <li><a href="#gallery"><span class="num">05</span>Gallery</a></li>
+      <li><a href="#reviews"><span class="num">06</span>Voices</a></li>
+      <li><a href="#space"><span class="num">07</span>The Space</a></li>
+      <li><a href="#story"><span class="num">08</span>Our Story</a></li>
+      <li><a href="#offers"><span class="num">09</span>Offerings</a></li>
+      <li><a href="#location"><span class="num">10</span>Find Us</a></li>
+      <li><a href="#reservation"><span class="num">11</span>Book Table</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       01 · HERO / INTRO
+       ═══════════════════════════════════════════════ -->
+  <section id="intro">
+    <div class="intro-content">
+      <div class="intro-pre-heading reveal-fade">
+        Heritage South Indian Kitchen
+      </div>
+      <h1 class="intro-headline">
+        <span class="line"><span>Served on a leaf.</span></span>
+        <span class="line"><span>Ground on stone.</span></span>
+        <span class="line"><span>Crafted for the senses.</span></span>
+      </h1>
+      <div class="intro-meta">
+        <p class="intro-tagline">
+          Traditional Tamil Nadu heritage re-envisioned through a refined, contemporary lens. Organic terracotta, fresh brass, and slow-aged recipes served daily in Manhattan.
+        </p>
+        <div class="scroll-indicator" aria-hidden="true">
+          <div class="scroll-line"></div>
+          <span>Scroll</span>
+        </div>
+      </div>
+    </div>
+    <div class="intro-hero-image reveal-fade">
+      <img src="https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=800&q=80" alt="Traditional South Indian banana leaf feast with rice, sambar, and an array of side dishes" width="800" height="1000">
+    </div>
+  </section>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       02 · PHILOSOPHY
+       ═══════════════════════════════════════════════ -->
+  <section id="philosophy">
+    <div class="philosophy-grid container">
+      <div class="philosophy-text">
+        <div class="section-label reveal-up">
+          <span>Philosophy</span>
+        </div>
+        <blockquote class="philosophy-quote reveal-up" style="transition-delay: 0.05s;">
+          Eating is a sensory conversation. When your hands touch a warm banana leaf, the meal begins long before the first bite.
+        </blockquote>
+        <p class="philosophy-body reveal-up" style="transition-delay: 0.1s;">
+          At Sembu, we strip away the excess of modern restaurant templating. We trace the lineage of our cooking to the Chettinad plains, the lush Kaveri delta, and the vibrant coastal waters of Thoothukudi. We honor the tools that built our cuisine — using authentic soapstone vessels (kalchatti) and copper vessels that evenly hold spice and flame.
+        </p>
+        <p class="philosophy-body reveal-up" style="transition-delay: 0.15s;">
+          We source heirloom rice varieties like Ponni and Mappillai Samba, grinding our spices raw on stones each morning. No compromises, no shortcuts — just clean, elegant Tamil heritage served on organic leaves.
+        </p>
+      </div>
+      <div class="philosophy-image-frame reveal-up" style="transition-delay: 0.2s;">
+        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80" alt="Hand-selected dried Indian spices on a textured stone surface" loading="lazy" width="800" height="1000">
+      </div>
+    </div>
+  </section>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       03 · FULL MENU
+       ═══════════════════════════════════════════════ -->
+  <section id="full-menu">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span>The Menu</span>
+      </div>
+      <h2 class="section-headline reveal-up" style="transition-delay: 0.05s;">
+        Our Daily Culinary Canvas
+      </h2>
+      <p class="section-subline reveal-up" style="transition-delay: 0.1s;">
+        Selected recipes from Tamil Nadu's diverse culinary pockets. Prepared with cold-pressed sesame oil, native turmeric, and hand-ground masalas.
+      </p>
+
+      <!-- Category Filters -->
+      <div class="menu-filter-bar reveal-up" style="transition-delay: 0.15s;" role="tablist" aria-label="Filter menu by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Dishes</button>
+        <button class="filter-btn" data-filter="tiffin" role="tab" aria-selected="false">Tiffin (Breakfast)</button>
+        <button class="filter-btn" data-filter="meals" role="tab" aria-selected="false">Banana Leaf Meals</button>
+        <button class="filter-btn" data-filter="chettinad" role="tab" aria-selected="false">Chettinad</button>
+        <button class="filter-btn" data-filter="curries" role="tab" aria-selected="false">Curries &amp; Breads</button>
+        <button class="filter-btn" data-filter="beverages" role="tab" aria-selected="false">Beverages</button>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div class="menu-grid" role="tabpanel">
+        
+        <!-- TIFFIN ITEMS -->
+        <article class="menu-item" data-category="tiffin">
+          <div class="menu-item-image">
+            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80" alt="Golden crispy Ghee Roast Dosa served with traditional chutneys" loading="lazy" width="800" height="500">
+          </div>
+          <span class="menu-item-badge">Grandmother's Recipe</span>
+          <div class="menu-item-body">
+            <div class="menu-item-header">
+              <div class="menu-item-title">
+                <h3 class="menu-item-name">Ghee Roast Dosa</h3>
+              </div>
+              <span class="menu-item-price">$18</span>
+            </div>
+            <p class="menu-item-desc">A paper-thin, crispy fermented rice and lentil crepe, painted with pure cow ghee. Served with coconut, tomato, and mint chutneys alongside hot sambar.</p>
+            <div class="menu-item-footer">
+              <span class="dietary-tag veg">Veg</span>
+              <div class="spice-indicator" aria-label="Mild spice">
+                <span class="spice-chili">🌶️</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="tiffin">
+          <div class="menu-item-image">
+            <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80" alt="Fluffy steamed rice cakes with gun-powder spices" loading="lazy" width="800" height="500">
+          </div>
+          <span class="menu-item-badge">Bestseller</span>
+          <div class="menu-item-body">
+            <div class="menu-item-header">
+              <div class="menu-item-title">
+                <h3 class="menu-item-name">Kanchipuram Podi Idli</h3>
+              </div>
+              <span class="menu-item-price">$16</span>
+            </div>
+            <p class="menu-item-desc">Fluffy steamed rice cakes tossed in cold-pressed sesame oil and gun-powder spice mix (karapodi). Warm, comforting, and intensely aromatic.</p>
+            <div class="menu-item-footer">
+              <span class="dietary-tag veg">Veg</span>
+              <div class="spice-indicator" aria-label="Medium spice">
+                <span class="spice-chili">🌶️🌶️</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- MEALS -->
+        <article class="menu-item" data-category="meals">
+          <div class="menu-item-image">
+            <img src="https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&w=800&q=80" alt="Traditional South Indian Thali on a fresh green banana leaf" loading="lazy" width="800" height="500">
+          </div>
+          <span class="menu-item-badge">Chef's Signature</span>
+          <div class="menu-item-body">
+            <div class="menu-item-header">
+              <div class="menu-item-title">
+                <h3 class="menu-item-name">Sembu Rajabhogam Feast</h3>
+              </div>
+              <span class="menu-item-price">$45</span>
+            </div>
+            <p class="menu-item-desc">A complete sensory experience served on a fresh banana leaf. Includes heirloom Ponni rice, sambar, rasam, kootu, poriyal, house pickle, appalam, and sweet payasam.</p>
+            <div class="menu-item-footer">
+              <span class="dietary-tag veg">Veg</span>
+              <div class="spice-indicator" aria-label="Medium spice">
+                <span class="spice-chili">🌶️🌶️</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHETTINAD SPECIALS -->
+        <article class="menu-item" data-category="chettinad">
+          <div class="menu-item-image">
+            <img src="https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=800&q=80" alt="Spicy peppercorn aromatic chicken dry fry" loading="lazy" width="800" height="500">
+          </div>
+          <span class="menu-item-badge">Legendary</span>
+          <div class="menu-item-body">
+            <div class="menu-item-header">
+              <div class="menu-item-title">
+                <h3 class="menu-item-name">Chettinad Pepper Chicken</h3>
+              </div>
+              <span class="menu-item-price">$28</span>
+            </div>
+            <p class="menu-item-desc">Free-range chicken slow-cooked with fresh-ground black peppercorns, fennel seeds, and curry leaves. Rich, dark, dry masala with intense heat.</p>
+            <div class="menu-item-footer">
+              <span class="dietary-tag non-veg">Non-Veg</span>
+              <div class="spice-indicator" aria-label="Extra spicy">
+                <span class="spice-chili">🌶️🌶️🌶️</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="chettinad">
+          <div class="menu-item-image">
+            <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=800&q=80" alt="Stuffed eggplants in rich sesame oil curry" loading="lazy" width="800" height="500">
+          </div>
+          <div class="menu-item-body">
+            <div class="menu-item-header">
+              <div class="menu-item-title">
+                <h3 class="menu-item-name">Ennai Kathirikai Masala</h3>
+              </div>
+              <span class="menu-item-price">$24</span>
+            </div>
+            <p class="menu-item-desc">Baby eggplants stuffed with a hand-ground spice paste of poppy seeds, coconut, and tamarind, simmered in cold-pressed sesame oil.</p>
+            <div class="menu-item-footer">
+              <span class="dietary-tag veg">Veg</span>
+              <div class="spice-indicator" aria-label="Medium spice">
+                <span class="spice-chili">🌶️🌶️</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CURRIES & BREADS -->
+        <article class="menu-item" data-category="curries">
+          <div class="menu-item-image">
+            <img src="https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=800&q=80" alt="Multi-layered flaky Madurai Bun Parotta flatbread" loading="lazy" width="800" height="500">
+          </div>
+          <span class="menu-item-badge">Bestseller</span>
+          <div class="menu-item-body">
+            <div class="menu-item-header">
+              <div class="menu-item-title">
+                <h3 class="menu-item-name">Madurai Bun Parotta</h3>
+              </div>
+              <span class="menu-item-price">$12</span>
+            </div>
+            <p class="menu-item-desc">Flaky, multi-layered spiral flatbread cooked on a cast-iron griddle. Soft like a bun, crunchy on the edges. Served with spicy vegetable salna gravy.</p>
+            <div class="menu-item-footer">
+              <span class="dietary-tag veg">Veg</span>
+              <div class="spice-indicator" aria-label="Medium spice">
+                <span class="spice-chili">🌶️🌶️</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- BEVERAGES -->
+        <article class="menu-item" data-category="beverages">
+          <div class="menu-item-image">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Traditional chicory filter coffee decoction" loading="lazy" width="800" height="500">
+          </div>
+          <span class="menu-item-badge">Heritage Brew</span>
+          <div class="menu-item-body">
+            <div class="menu-item-header">
+              <div class="menu-item-title">
+                <h3 class="menu-item-name">Madras Filter Coffee</h3>
+              </div>
+              <span class="menu-item-price">$7</span>
+            </div>
+            <p class="menu-item-desc">Chicory-infused coffee decoction brewed in a traditional brass drip filter, frothed high with hot, thick milk. Served in a copper davara-tumbler.</p>
+            <div class="menu-item-footer">
+              <span class="dietary-tag veg">Veg</span>
+              <div class="spice-indicator"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       04 · THE TASTING JOURNEY
+       ═══════════════════════════════════════════════ -->
+  <section id="signature-journey">
+    <div class="journey-intro">
+      <div class="section-label" style="justify-content: center;">
+        <span>The Experience</span>
+      </div>
+      <h2 class="section-headline">The Ritual of the Feast</h2>
+      <p class="section-subline" style="margin: 0 auto;">
+        Eating off a banana leaf is a choreographed progression designed to cool the system, cleanse the palate, and nourish the body. Here is your path.
+      </p>
+    </div>
+
+    <div class="journey-steps">
+      <!-- Step 1 -->
+      <article class="journey-step reveal-up">
+        <div class="journey-info">
+          <span class="journey-num">01</span>
+          <h3 class="journey-name">The Purifying Water</h3>
+          <p class="journey-desc">
+            The ritual begins when water is sprinkled to cleanse the green banana leaf. The top half is reserved for secondary vegetables, dry stir-fries, and pickles, while the bottom center welcomes the grain.
+          </p>
+        </div>
+        <div class="journey-visual">
+          <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=800&q=80" alt="Banana leaf texture detail" loading="lazy" width="800" height="500">
+        </div>
+      </article>
+
+      <!-- Step 2 -->
+      <article class="journey-step reveal-up">
+        <div class="journey-info">
+          <span class="journey-num">02</span>
+          <h3 class="journey-name">The Spiced Sambar &amp; Rasam</h3>
+          <p class="journey-desc">
+            Hot Ponni rice is crowned with clarified ghee and slow-cooked lentil sambar, followed by a light pour of tamarind-infused pepper rasam designed to spark your digestion.
+          </p>
+        </div>
+        <div class="journey-visual">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80" alt="Rich simmering sambar soup" loading="lazy" width="800" height="500">
+        </div>
+      </article>
+
+      <!-- Step 3 -->
+      <article class="journey-step reveal-up">
+        <div class="journey-info">
+          <span class="journey-num">03</span>
+          <h3 class="journey-name">The Davara Froth</h3>
+          <p class="journey-desc">
+            A traditional ending: hot milk and coffee decoction poured dynamically from tumbler to davara, aerated to create a perfect cap of silk foam. Brewed with chicory and served at precisely 160 degrees.
+          </p>
+        </div>
+        <div class="journey-visual">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Filter coffee closeup" loading="lazy" width="800" height="500">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       05 · IMAGE GALLERY
+       ═══════════════════════════════════════════════ -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span>Gallery</span>
+      </div>
+      <h2 class="section-headline reveal-up" style="transition-delay: 0.05s;">Earthy Moments</h2>
+      <p class="section-subline reveal-up" style="transition-delay: 0.1s;">
+        Catching steam, copper vessels, raw stone pestles, and golden crispy dosas. Click to expand.
+      </p>
+
+      <div class="gallery-masonry reveal-up" style="transition-delay: 0.15s;">
+        
+        <div class="gallery-card">
+          <img src="images/dosa_closeup.png" alt="Crisp paper-thin dosa close up" width="800" height="600">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-tag">Tiffin</span>
+            <span class="gallery-card-title">Crisp Ghee Roast</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Terracotta clay vessels on shelves" width="800" height="1066">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-tag">Craft</span>
+            <span class="gallery-card-title">Terracotta Urns</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/spices_chilies.png" alt="Dry spices and red chilies" width="800" height="600">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-tag">Spices</span>
+            <span class="gallery-card-title">Hand-selected Masala</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/idli_steamed.png" alt="Steamed fluffy idli rice cakes" width="800" height="600">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-tag">Breakfast</span>
+            <span class="gallery-card-title">Steamed Jasmine Idli</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Hot filter coffee being poured" width="800" height="533">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-tag">Brew</span>
+            <span class="gallery-card-title">The Aeration Pour</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="images/banana_leaf_lunch.png" alt="Banana leaf set with South Indian lunch" width="800" height="600">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-tag">Feast</span>
+            <span class="gallery-card-title">Banana Leaf Lunch</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-label="Expanded gallery image" aria-modal="true">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close image viewer">✕</button>
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" width="1200" height="800">
+    </div>
+  </div>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       06 · REVIEWS
+       ═══════════════════════════════════════════════ -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-label" style="justify-content: center;">
+        <span>Voices</span>
+      </div>
+
+      <div class="reviews-aggregate reveal-up">
+        <span class="aggregate-text">4.9 ★</span>
+        <div class="aggregate-stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+        <p class="section-subline" style="margin: 0.5em auto 0;">Compiled from over 1,200 reviews on Google &amp; Yelp.</p>
+      </div>
+
+      <!-- Single Featured cycling review -->
+      <div class="featured-review reveal-up">
+        <blockquote class="featured-review-text" id="featured-quote">
+          "An extraordinary intersection of traditional Tamil spices with a modern design studio aesthetic. Every dosa feels curated, and the filter coffee is high art."
+        </blockquote>
+        <p class="featured-review-author" id="featured-author">Anand Viswanathan</p>
+        <p class="featured-review-source" id="featured-source">Zomato · 4 weeks ago</p>
+      </div>
+    </div>
+
+    <!-- Scrolling Marquee of quotes -->
+    <div class="reviews-marquee-wrapper reveal-fade">
+      <div class="reviews-marquee" id="marquee-track">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">"The mutton chukka was phenomenally hot and delicious. Eating with fingers makes it twice as good."</p>
+          <p class="review-author">Karthik R.</p>
+          <span class="review-source">Google · April 2026</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">"Beautifully designed space. It feels like an art gallery but the food is authentic, pure, and comforting."</p>
+          <p class="review-author">Sophia L.</p>
+          <span class="review-source">Yelp · March 2026</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">"Their podi idli is magic. Soft as clouds with just the right hit of roasted dal spice and sesame oil."</p>
+          <p class="review-author">Dinesh K.</p>
+          <span class="review-source">Swiggy · 1 week ago</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       07 · THE SPACE
+       ═══════════════════════════════════════════════ -->
+  <section id="space">
+    <div class="space-layout">
+      <div class="space-content reveal-up">
+        <div class="section-label">
+          <span>The Space</span>
+        </div>
+        <h2 class="space-title">Crafted with Clay, Timber, &amp; Brass</h2>
+        <p class="space-desc">
+          Sembu has no loud colors or neon posters. Our dining room is clad in natural terracotta tiles imported from craft clusters in Karaikudi. Raw teak wood tables host custom-cut copper plates and brass tumblers. We sit close to a wood-fired hearth where coffee beans are roasted fresh.
+        </p>
+        <p class="space-desc">
+          Designed by modern studio sensibilities, every shadow in the dining room is carefully shaped to replicate the cool, dark comfort of heritage courtyard houses of rural Tamil Nadu.
+        </p>
+      </div>
+
+      <div class="space-visual-grid reveal-up" style="transition-delay: 0.1s;">
+        <div class="space-img-wrapper wide">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Modern minimalist interior dining room with wooden tables and mood lighting" loading="lazy" width="800" height="450">
+        </div>
+        <div class="space-img-wrapper square">
+          <img src="https://images.unsplash.com/photo-1584988771342-9907c11f421f?auto=format&fit=crop&w=800&q=80" alt="Earthy food setup detail" loading="lazy" width="800" height="800">
+        </div>
+        <div class="space-img-wrapper square">
+          <img src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=800&q=80" alt="Stone mortar crushing aromatic spices" loading="lazy" width="800" height="800">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       08 · OUR STORY
+       ═══════════════════════════════════════════════ -->
+  <section id="story">
+    <div class="story-layout">
+      <div class="story-sticky-card reveal-up">
+        <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=800&q=80" alt="Hands grinding spices raw on stone" loading="lazy" width="800" height="1066">
+      </div>
+      <div class="story-narrative reveal-up" style="transition-delay: 0.1s;">
+        <div class="section-label">
+          <span>Our Story</span>
+        </div>
+        <h2 class="story-heading">From the Plains of Karaikudi</h2>
+        <p class="story-body">
+          Sembu was founded to tell the untold story of Chettinad and delta cuisine. Our family kitchen back in Karaikudi kept a handwritten manuscript of spice pairings dating back to 1912. These recipes relied on rare forest barks like kalpasi (stone flower) and marathi mokku (kapok buds), ground by hand with water on a stone ammi-kallu.
+        </p>
+        <blockquote class="story-pullquote">
+          "The copper vessel does not just cook food; it seals the aroma of the seed before it can escape."
+        </blockquote>
+        <p class="story-body">
+          We brought these techniques to New York because we wanted to prove that South Indian food is not defined by cheap metal trays and fast buffet lines. It is a slow, deeply complex culinary craft that sits comfortably in the finest dining spaces of the world.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       09 · OFFERS & PROMOTIONS
+       ═══════════════════════════════════════════════ -->
+  <section id="offers">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span>Offerings</span>
+      </div>
+      <h2 class="section-headline reveal-up" style="transition-delay: 0.05s;">Seasonal Experiences</h2>
+      <p class="section-subline reveal-up" style="transition-delay: 0.1s;">
+        Exclusive, curated menu rituals available for limited durations.
+      </p>
+
+      <div class="offers-grid stagger-children">
+        <!-- Offer 1 -->
+        <article class="offer-card">
+          <span class="offer-tag">Harvest Special</span>
+          <h3 class="offer-title">Grand Pongal Feast</h3>
+          <p class="offer-desc">
+            A celebration of the Tamil harvest. Slow-cooked sweet sennel rice in earthen pots, freshly tapped jaggery payasam, and raw field beans curry served with heirloom grain dosa.
+          </p>
+          <div class="offer-countdown" data-end="2026-07-31T23:59:59" aria-label="Countdown timer">
+            <div class="countdown-segment">
+              <span class="countdown-val" data-unit="days">00</span>
+              <span class="countdown-unit">Days</span>
+            </div>
+            <div class="countdown-segment">
+              <span class="countdown-val" data-unit="hours">00</span>
+              <span class="countdown-unit">Hours</span>
+            </div>
+            <div class="countdown-segment">
+              <span class="countdown-val" data-unit="minutes">00</span>
+              <span class="countdown-unit">Mins</span>
+            </div>
+          </div>
+          <a href="#reservation" class="offer-cta">Book Table</a>
+        </article>
+
+        <!-- Offer 2 -->
+        <article class="offer-card">
+          <span class="offer-tag">Midweek Ritual</span>
+          <h3 class="offer-title">Filter Coffee Happy Hour</h3>
+          <p class="offer-desc">
+            Sip frothed Madras filter coffee paired with fresh hot vazhaipoo vada (banana flower cutlets). Served at our courtyard counter from Tuesday to Thursday.
+          </p>
+          <a href="#reservation" class="offer-cta">Claim Spot</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="accent-rule">
+
+  <!-- ═══════════════════════════════════════════════
+       10 · LOCATIONS & MAP
+       ═══════════════════════════════════════════════ -->
+  <section id="location">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span>Find Us</span>
+      </div>
+      <h2 class="section-headline reveal-up" style="transition-delay: 0.05s;">Our Hearth in the City</h2>
+
+      <div class="location-layout">
+        <!-- Stylized Map Graphic -->
+        <div class="location-map-container reveal-up" style="transition-delay: 0.1s;" aria-label="Map showing Sembu near Union Square, NYC">
+          <div class="location-map-graphic" aria-hidden="true"></div>
+          <div class="map-street horizontal" style="top: 30%;" aria-hidden="true"></div>
+          <div class="map-street horizontal" style="top: 65%;" aria-hidden="true"></div>
+          <div class="map-street vertical" style="left: 40%;" aria-hidden="true"></div>
+          <div class="map-street vertical" style="left: 70%;" aria-hidden="true"></div>
+          <div class="map-pin" aria-hidden="true"></div>
+          <span class="location-map-label" style="position: absolute; top: 48%; left: 47%;">SEMBU</span>
+        </div>
+
+        <!-- Info details -->
+        <div class="location-details reveal-up" style="transition-delay: 0.15s;">
+          <div class="location-info-block">
+            <h3>Address</h3>
+            <p>18 East 16th Street<br>New York, NY 10003<br>Quiet brownstone basement entrance</p>
+          </div>
+
+          <div class="location-info-block">
+            <h3>Hours</h3>
+            <p>Tuesday – Sunday: 11:30 AM – 10:00 PM<br>Closed Mondays</p>
+          </div>
+
+          <div class="location-info-block">
+            <h3>Transit &amp; Parking</h3>
+            <p>🚇 Union Square Station (4, 5, 6, L, N, Q, R, W) — 2 min walk<br>🚗 Street parking available after 6 PM; garage at 110 University Place.</p>
+          </div>
+
+          <div class="location-storefront">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Sembu minimalist entry with brass lighting and wooden frame" loading="lazy" width="800" height="450">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       11 · RESERVATION
+       ═══════════════════════════════════════════════ -->
+  <section id="reservation">
+    <div class="reservation-container">
+      <div class="section-label" style="justify-content: center;">
+        <span>Book Table</span>
+      </div>
+      <h2 class="section-headline">Gather at the Hearth</h2>
+      <p class="section-subline" style="margin: 0.5em auto 0;">
+        Reservations open 30 days in advance. Leaf dinner seatings are strictly timed for spice freshness.
+      </p>
+
+      <form id="booking-form" class="booking-form reveal-up" style="transition-delay: 0.1s;" aria-label="Table reservation form">
+        <div class="booking-field">
+          <label for="date">Date</label>
+          <input type="date" id="date" required>
+        </div>
+        <div class="booking-field">
+          <label for="guests">Guests</label>
+          <select id="guests" required>
+            <option value="" disabled selected>Select size</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="6">6 Guests</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="preference">Dining Preference</label>
+          <select id="preference">
+            <option value="leaf">Traditional Leaf Table</option>
+            <option value="counter">Brass Dosa Counter</option>
+          </select>
+        </div>
+
+        <div class="time-slots" role="radiogroup" aria-label="Select dining slot">
+          <button type="button" class="time-slot" role="radio" aria-checked="false">12:00 PM</button>
+          <button type="button" class="time-slot" role="radio" aria-checked="false">1:30 PM</button>
+          <button type="button" class="time-slot unavailable" role="radio" aria-checked="false" aria-disabled="true">6:00 PM</button>
+          <button type="button" class="time-slot" role="radio" aria-checked="false">7:30 PM</button>
+          <button type="button" class="time-slot" role="radio" aria-checked="false">9:00 PM</button>
+        </div>
+
+        <button type="submit" class="booking-submit">Book Table</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Sembu</h4>
+        <p>A contemporary portal to the culinary rituals of Southern India. Crafted with earth, hand-ground seeds, and time.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Location</h4>
+        <p>18 East 16th Street<br>New York, NY 10003<br><a href="tel:+12125550189">+1 (212) 555-0189</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <p><a href="mailto:hearth@sembu.nyc">hearth@sembu.nyc</a><br><a href="#instagram">Instagram →</a><br><a href="#journal">Our Journal →</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Tue – Sun: 11:30 AM – 10:00 PM<br>Mondays Closed</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-bottom-text">© 2026 Sembu. All rights reserved. Designed with restraint.</span>
+      <span class="footer-tamil-closing">Nandri</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
